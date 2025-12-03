@@ -1,0 +1,7 @@
+openai
+pandas
+python-dotenv
+fastapi
+uvicorn
+fuzzywuzzy
+python-Levenshtein

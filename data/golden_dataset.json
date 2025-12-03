@@ -1,0 +1,79 @@
+[
+  {
+    "id": "barham",
+    "standard_form": "barham",
+    "variations": [
+      "barham",
+      "berham"
+    ],
+    "gender": "unknown",
+    "origin": "unknown"
+  },
+  {
+    "id": "invalid entry",
+    "standard_form": "invalid entry",
+    "variations": [
+      "invalid entry"
+    ],
+    "gender": "unknown",
+    "origin": "unknown"
+  },
+  {
+    "id": "mohammad",
+    "standard_form": "mohammad",
+    "variations": [
+      "mohammad",
+      "muhamad"
+    ],
+    "gender": "unknown",
+    "origin": "unknown"
+  },
+  {
+    "id": "william",
+    "standard_form": "william",
+    "variations": [
+      "william"
+    ],
+    "gender": "unknown",
+    "origin": "unknown"
+  },
+  {
+    "id": "wilyam",
+    "standard_form": "wilyam",
+    "variations": [
+      "wilyam"
+    ],
+    "gender": "unknown",
+    "origin": "unknown"
+  },
+  {
+    "id": "برهم",
+    "standard_form": "برهم",
+    "variations": [
+      "برهم",
+      "برههم",
+      "بەرهەم"
+    ],
+    "gender": "unknown",
+    "origin": "unknown"
+  },
+  {
+    "id": "محمد",
+    "standard_form": "محمد",
+    "variations": [
+      "محمد",
+      "محمّد"
+    ],
+    "gender": "unknown",
+    "origin": "unknown"
+  },
+  {
+    "id": "ولیام",
+    "standard_form": "ولیام",
+    "variations": [
+      "ولیام"
+    ],
+    "gender": "unknown",
+    "origin": "unknown"
+  }
+]
